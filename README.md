@@ -1,6 +1,6 @@
 # Telegram AI Agent
 
-An intelligent Telegram bot that processes text and voice messages, reasons over them using an AI language model, and triggers automated actions in GoHighLevel (GHL), Slack, and Google Calendar.
+I built an AI agent that listens to Telegram messages and voice notes, understands the intent behind them, and automatically books calendar events, updates GoHighLevel contacts and pipelines, and sends Slack notifications — all without opening a single app manually.
 
 ---
 
